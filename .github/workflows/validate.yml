@@ -1,0 +1,49 @@
+# PURPOSE: Validate registry snapshots on push/PR using SCP pattern_record validators.
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install SCP validators
+        run: pip install "git+https://github.com/ManintheCrowds/SCP@main"
+      - name: Validate snapshot files
+        run: |
+          python <<'PY'
+          import json
+          from pathlib import Path
+          from scp import pattern_record as pr
+
+          root = Path(".")
+          errors = []
+          for path in sorted(root.glob("snapshots/*/registry.json")):
+              snapshot = json.loads(path.read_text(encoding="utf-8"))
+              env = pr.validate_snapshot(snapshot)
+              if not env["valid"]:
+                  errors.append(f"{path}: envelope {env['errors']}")
+              patterns = snapshot.get("patterns") or []
+              pat = pr.validate_snapshot_patterns(patterns)
+              if not pat["valid"]:
+                  errors.append(f"{path}: patterns {pat['errors'][:5]}")
+              expected = pr.canonical_patterns_etag(patterns)
+              if snapshot.get("etag") != expected:
+                  errors.append(f"{path}: etag mismatch")
+          latest = root / "latest.json"
+          if latest.is_file():
+              pointer = json.loads(latest.read_text(encoding="utf-8"))
+              if pointer.get("schema_revision") != "scp.registry_pointer.v1":
+                  errors.append("latest.json: invalid schema_revision")
+          if errors:
+              raise SystemExit("\n".join(errors))
+          print("validation ok")
+          PY
