@@ -2,11 +2,23 @@
 
 **Spec:** [SCP_R2_REGISTRY_HOSTING.md](https://github.com/ManintheCrowds/SCP/blob/main/docs/SCP_R2_REGISTRY_HOSTING.md)
 
+## Inspiration and metaphor
+
+This registry implements the **mutualistic** branch of the Bitcoin–mycelium metaphor popularized by [Brandon Quittem — Bitcoin is the Mycelium of Money](https://brandonquittem.com/bitcoin-is-the-mycelium-of-money/) and extended by Paul Stamets' work on fungal networks (*Mycelium Running*).
+
+| Ecological mode | Registry behavior |
+|-----------------|-------------------|
+| **Mutualistic** | Nodes share anonymized threat pattern signatures; each participant strengthens collective defense without exposing raw prompts or host data. |
+| **Saprotrophic** | Patterns derived from neutralized/composted attack attempts — dead adversarial material recycled into defensive substrate. |
+| **Parasitic** | *Out of scope for contribution* — raw exfiltration payloads, PII, and credential-bearing patterns are rejected (see accept/reject criteria below). |
+
+Extended essay: [Fungal Ecology of Bitcoin Defense](https://github.com/ManintheCrowds/MiscRepos/blob/main/corpus/drafts/05-fungal-ecology-of-bitcoin-defense.md) (draft).
+
 ## Maintainers
 
 | Role | Contact | Responsibility |
 |------|---------|----------------|
-| Lead maintainer | _TBD_ | Releases, tag integrity, allowlist pubkey |
+| Lead maintainer | [ManintheCrowds](https://github.com/ManintheCrowds) | Releases, tag integrity, allowlist pubkey |
 | Reviewers | _TBD_ | PR review, deny-list enforcement |
 
 ## Release cadence
