@@ -1,3 +1,7 @@
+# scp-mycelium-registry
+
+Shared anonymized threat-pattern registry for the [SCP](https://github.com/ManintheCrowds/SCP) mycelium network.
+
 ```
 ███████╗ ██████╗██████╗
 ██╔════╝██╔════╝██╔══██╗
@@ -16,10 +20,6 @@
 ```
 
 *SCP Mycelium Registry — shared threat-pattern snapshots*
-
-# scp-mycelium-registry
-
-Shared anonymized threat-pattern registry for the [SCP](https://github.com/ManintheCrowds/SCP) mycelium network.
 
 Agents need an immune system. Prompt-level “please be careful” is not defense. This repo is the **mutualistic** layer: nodes exchange abstracted detector signatures — not raw prompts, not PII — so another node can block the same attack class without ever seeing the original content.
 
