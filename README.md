@@ -156,7 +156,7 @@ When Fedimint AuthModule (or an equivalent capability mint) exists, high-stakes 
 
 ## Security
 
-Report sensitive issues (patterns that exfiltrate data, malicious maintainer activity) via private GitHub security advisory or the contact in [GOVERNANCE.md](GOVERNANCE.md). Do **not** open public issues for undisclosed harmful pattern content until maintainers acknowledge.
+Report sensitive issues (patterns that exfiltrate data, malicious maintainer activity) via [SECURITY.md](SECURITY.md) — prefer [GitHub private vulnerability reporting](https://github.com/ManintheCrowds/scp-mycelium-registry/security/advisories/new) or the lead maintainer in [GOVERNANCE.md](GOVERNANCE.md). Do **not** open public issues for undisclosed harmful pattern content until maintainers acknowledge.
 
 ---
 

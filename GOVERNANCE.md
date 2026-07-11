@@ -63,7 +63,7 @@ Community operators may publish anonymized patterns via R3 `scp_contribute_patte
 
 ## Security disclosure
 
-Report sensitive issues (e.g. patterns that exfiltrate data, malicious maintainer activity) via _TBD security contact_ or private GitHub security advisory.
+Report sensitive issues (e.g. patterns that exfiltrate data, malicious maintainer activity) via **[GitHub private vulnerability reporting](https://github.com/ManintheCrowds/scp-mycelium-registry/security/advisories/new)** on this repository, or contact the lead maintainer ([ManintheCrowds](https://github.com/ManintheCrowds)). See [SECURITY.md](SECURITY.md).
 
 Do **not** open public issues for undisclosed harmful pattern content until maintainers acknowledge.
 
