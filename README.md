@@ -1,3 +1,22 @@
+```
+███████╗ ██████╗██████╗
+██╔════╝██╔════╝██╔══██╗
+███████╗██║     ██████╔╝
+╚════██║██║     ██╔═══╝
+███████║╚██████╗██║
+╚══════╝ ╚═════╝╚═╝
+
+
+███╗   ███╗██╗   ██╗ ██████╗███████╗██╗     ██╗██╗   ██╗███╗   ███╗
+████╗ ████║╚██╗ ██╔╝██╔════╝██╔════╝██║     ██║██║   ██║████╗ ████║
+██╔████╔██║ ╚████╔╝ ██║     █████╗  ██║     ██║██║   ██║██╔████╔██║
+██║╚██╔╝██║  ╚██╔╝  ██║     ██╔══╝  ██║     ██║██║   ██║██║╚██╔╝██║
+██║ ╚═╝ ██║   ██║   ╚██████╗███████╗███████╗██║╚██████╔╝██║ ╚═╝ ██║
+╚═╝     ╚═╝   ╚═╝    ╚═════╝╚══════╝╚══════╝╚═╝ ╚═════╝ ╚═╝     ╚═╝
+```
+
+*SCP Mycelium Registry — shared threat-pattern snapshots*
+
 # scp-mycelium-registry
 
 Shared anonymized threat-pattern registry for the [SCP](https://github.com/ManintheCrowds/SCP) mycelium network.
@@ -57,11 +76,13 @@ Payment (e.g. L402 on a payload edge) is **not** attestation. Agent secp256k1 ke
 
 ---
 
-## Canonical snapshot (v0.1.0)
+## Canonical snapshot (v0.2.0 draft)
 
 ```
-https://raw.githubusercontent.com/ManintheCrowds/scp-mycelium-registry/v0.1.0/snapshots/v0.1.0/registry.json
+https://raw.githubusercontent.com/ManintheCrowds/scp-mycelium-registry/v0.2.0/snapshots/v0.2.0/registry.json
 ```
+
+*(URL live after tag `v0.2.0` is published. Until then, use the tree on `main` under `snapshots/v0.2.0/`.)*
 
 Latest pointer:
 
@@ -69,18 +90,15 @@ Latest pointer:
 https://raw.githubusercontent.com/ManintheCrowds/scp-mycelium-registry/main/latest.json
 ```
 
-v0.1.0 ships **68** abstracted patterns (injection, jailbreak nicknames, multilingual overrides, hostile_ux, and related buckets). CI re-validates envelope, patterns, and canonical `etag` on every push.
+**v0.2.0** (precision pass, SCP-MYC-PREC-1): **55** patterns — removed high-FP `hostile_ux` / ambiguous power-word tokens, merged bitcoin bucket mirrors into `bitcoin_inscription_override`, promoted credential/root-exfil patterns to `risk_tier: high`. Ledger: [mycelium-registry-precision-debt.md](https://github.com/ManintheCrowds/MiscRepos/blob/main/docs/adhoc/mycelium-registry-precision-debt.md).
 
-Git tags `vX.Y.Z` and their `snapshots/vX.Y.Z/` trees are **immutable**. Fixes ship as a new semver tag; `latest.json` on `main` moves forward. Never rewrite an existing tag.
+Prior immutable bootstrap **v0.1.0** (68 patterns) remains at:
 
-### Precision debt (known, tracked)
+```
+https://raw.githubusercontent.com/ManintheCrowds/scp-mycelium-registry/v0.1.0/snapshots/v0.1.0/registry.json
+```
 
-v0 is a bootstrap from packaged SCP detectors — useful, not sacred. Known follow-ups (do not “fix” by silently mutating a tagged snapshot):
-
-- Duplicate `normalized` detectors across some bitcoin-themed buckets (same string, different `registry_bucket`)
-- Broad `hostile_ux` tokens (e.g. `wrong`, `incorrect`) that can false-positive on ordinary critique
-
-Quality work belongs in a new snapshot + review, ideally gated by an eval/autoresearch metric — not vibes.
+CI re-validates envelope, patterns, and canonical `etag` on every push. Git tags `vX.Y.Z` and their `snapshots/vX.Y.Z/` trees are **immutable**. Fixes ship as a new semver tag; `latest.json` on `main` moves forward. Never rewrite an existing tag.
 
 ---
 

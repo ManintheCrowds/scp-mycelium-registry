@@ -1,2 +1,5 @@
 # Ignore editor artifacts
 .DS_Store
+
+# Local banner bake-off staging
+assets/banners/_bakeoff/

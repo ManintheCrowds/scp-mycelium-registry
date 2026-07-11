@@ -1,0 +1,14 @@
+id: scp-mycelium-tier-a
+tier: A
+text: "SCP MYCELIUM"
+artifact: scp-mycelium-tier-a.txt
+source: in-repo
+generator: figlet ANSI Shadow via T3MP3ST_BLU3H4T/scripts/shaded-banner/generate-tier-a.mjs (stacked SCP + MYCELIUM)
+date: 2026-07-10
+human_approved_by: bakeoff-recommendation-A5
+github_preview_checked: false
+notes: >-
+  Bake-off winner A5 from docs/brainstorms/2026-07-10-scp-mycelium-banner-bakeoff.md.
+  One-line ANSI Shadow "SCP MYCELIUM" was DNF at 95 cols. Tier B candidate staged as
+  scp-mycelium-tier-b-candidate.txt — do not promote without GitHub light/dark preview.
+max_width: 72

@@ -1,7 +1,7 @@
 {
   "schema_revision": "scp.registry_pointer.v1",
-  "version": "0.1.0",
-  "registry_url": "https://raw.githubusercontent.com/ManintheCrowds/scp-mycelium-registry/v0.1.0/snapshots/v0.1.0/registry.json",
-  "etag": "sha256:f3a6857db92b007775a4b46ad300396fa83c50b7ad031cc71ca8813a0e3c7d1a",
-  "published_at": "2026-07-03T00:56:20Z"
+  "version": "0.2.0",
+  "registry_url": "https://raw.githubusercontent.com/ManintheCrowds/scp-mycelium-registry/v0.2.0/snapshots/v0.2.0/registry.json",
+  "etag": "sha256:34092aac353c93cd6b4f54b06fb3c6457668a4334c09af0f4df94ccaa8fe2032",
+  "published_at": "2026-07-11T00:50:13Z"
 }
