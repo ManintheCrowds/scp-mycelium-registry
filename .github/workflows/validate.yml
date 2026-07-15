@@ -47,3 +47,5 @@ jobs:
               raise SystemExit("\n".join(errors))
           print("validation ok")
           PY
+      - name: Test release invariants
+        run: python -m unittest discover -s tests -v
