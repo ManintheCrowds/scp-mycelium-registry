@@ -1,5 +1,7 @@
 # Ignore editor artifacts
 .DS_Store
+__pycache__/
+*.py[cod]
 
 # Local banner bake-off staging
 assets/banners/_bakeoff/
